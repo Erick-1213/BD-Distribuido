@@ -1,0 +1,33 @@
+La empresa NetFast ISP es un proveedor de servicios de internet que opera mediante un sistema distribuido conformado
+por dos sedes claramente diferenciadas: la Sede Norte, encargada del área comercial, y la Sede Sur, encargada del 
+área técnica e infraestructura.
+
+Cada SEDE se identifica mediante un código único, además de registrar su nombre, dirección, teléfono y tipo de sede.
+
+En la Sede Norte se gestiona principalmente la información de los CLIENTES y sus CONTRATOS. De cada CLIENTE se 
+registran datos como cédula, nombre, dirección, teléfono y correo electrónico. Cada cliente pertenece a una sola sede, 
+pero una sede puede registrar varios clientes.
+
+Cuando un cliente adquiere un servicio, se genera un CONTRATO, donde se almacena información como la fecha de inicio,
+el estado del servicio y el tipo de soporte. Un cliente puede tener uno o varios contratos, pero cada contrato pertenece
+a un único cliente.
+
+Cada contrato está asociado a un PLAN de internet, el cual define características como nombre del plan, velocidad, precio
+ y tipo de conexión. Los planes son compartidos por ambas sedes, por lo que pueden ser utilizados tanto en la Sede Norte
+como en la Sede Sur.
+
+Por otro lado, la empresa registra a su personal mediante la entidad EMPLEADO, donde se almacenan datos generales como
+cédula, nombre, teléfono, correo y la sede a la que pertenece. Cada empleado trabaja únicamente en una sede.
+
+La entidad EMPLEADO se especializa en dos tipos: empleados administrativos y empleados técnicos. Todo empleado debe pertenecer
+obligatoriamente a una de estas categorías, perono puede pertenecer a ambas al mismo tiempo.
+
+Los empleados administrativos se encargan de realizar actividades de gestión en la Sede Norte, mientras que los empleados
+ técnicos se encargan de realizar instalaciones y gestionar los equipos en la Sede Sur.
+
+En la Sede Sur se administra la entidad EQUIPO, donde se registran los dispositivos utilizados para brindar el servicio de
+internet, como routers, módems u ONT. De cada equipo se almacena información como tipo, marca, modelo, número de serie,
+dirección IP y estado.
+
+Cada equipo es gestionado por un empleado técnico. Estos datos son utilizados únicamente en la Sede Sur, ya que corresponden 
+al proceso de gestión técnica e infraestructura, el cual no es necesario en la Sede Norte.
